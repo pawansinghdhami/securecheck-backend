@@ -2,6 +2,14 @@
 
 SecureCheck Backend is the API layer for a cybersecurity audit platform designed to help businesses assess website security, identify weaknesses, and monitor improvements over time. Built with FastAPI, it validates domains, inspects HTTPS and header security, evaluates cookie protections, and stores scan history for reporting and comparison.
 
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+
 ## What it does
 
 - Handles user authentication and session management
