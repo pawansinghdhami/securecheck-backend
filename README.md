@@ -51,6 +51,8 @@ Run the API locally:
 
 ```bash
 uvicorn main:app --reload
+
+python -m uvicorn main:app --reload
 ```
 
 The API will be available at:

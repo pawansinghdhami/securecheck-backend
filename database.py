@@ -1,12 +1,15 @@
+import os
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, DeclarativeBase
 
-DATABASE_URL = "postgresql+psycopg://securecheck:SecureCheckDev%40123@localhost:5432/securecheck"
+DATABASE_URL = os.environ["DATABASE_URL"]
+if DATABASE_URL.startswith("postgresql://"):
+    DATABASE_URL = DATABASE_URL.replace("postgresql://", "postgresql+psycopg://", 1)
 
 engine = create_engine(
     DATABASE_URL,
-    connect_args={"connect_timeout": 5},
-    echo=True
+    connect_args={"connect_timeout": 10},
+    pool_pre_ping=True,
 )
 
 SessionLocal = sessionmaker(
